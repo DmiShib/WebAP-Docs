@@ -1,0 +1,1 @@
+import{_ as a,o,c as t,a2 as s}from"./chunks/framework.DnrXFDHb.js";const g=JSON.parse('{"title":"FAQ 및 문제 해결","description":"","frontmatter":{},"headers":[],"relativePath":"ko/faq.md","filePath":"ko/faq.md"}'),c={name:"ko/faq.md"};function l(i,e,r,d,n,m){return o(),t("div",null,[...e[0]||(e[0]=[s("",19)])])}const p=a(c,[["render",l]]);export{g as __pageData,p as default};

@@ -1,0 +1,1 @@
+import{_ as a,o,c as t,a2 as s}from"./chunks/framework.DnrXFDHb.js";const g=JSON.parse('{"title":"FAQ & 故障排除","description":"","frontmatter":{},"headers":[],"relativePath":"zh/faq.md","filePath":"zh/faq.md"}'),c={name:"zh/faq.md"};function i(l,e,r,d,n,m){return o(),t("div",null,[...e[0]||(e[0]=[s("",19)])])}const p=a(c,[["render",i]]);export{g as __pageData,p as default};

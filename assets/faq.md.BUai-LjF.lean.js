@@ -1,0 +1,1 @@
+import{_ as t,o,c as a,a2 as s}from"./chunks/framework.DnrXFDHb.js";const m=JSON.parse('{"title":"FAQ & Troubleshooting","description":"","frontmatter":{},"headers":[],"relativePath":"faq.md","filePath":"faq.md"}'),i={name:"faq.md"};function r(l,e,n,c,d,h){return o(),a("div",null,[...e[0]||(e[0]=[s("",19)])])}const p=t(i,[["render",r]]);export{m as __pageData,p as default};
